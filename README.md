@@ -10,7 +10,7 @@ A simple and clean To-Do list app built with **React** and **Bootstrap**.
 - 📦 Responsive design with Bootstrap 5
 
 ## Screenshot
-![screenshot](screenshots/todolist.png)
+![screenshot](todolist.png)
 
 ## Getting Started
 
